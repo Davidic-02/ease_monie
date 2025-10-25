@@ -1,0 +1,52 @@
+name: ease_monie
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_hooks: ^0.21.3+1
+  smooth_page_indicator: ^1.2.1
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  local_auth: ^2.3.0
+  firebase_core: ^3.15.2
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  crypto: ^3.0.6
+  dio: ^5.9.0
+  retrofit: ^4.7.2
+  json_annotation: ^4.9.0
+  cupertino_icons: ^1.0.8
+  dropdown_search: ^6.0.2
+  google_maps_flutter: ^2.8.1
+  geolocator: ^14.0.2
+  google_places_flutter: ^2.1.1
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.0
+  cached_network_image: ^3.4.1
+  flutter_map_cache: ^2.0.0+1
+  dio_cache_interceptor: ^4.0.5
+
+
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.0
+  json_serializable: ^6.6.0
+  retrofit_generator: ^8.2.1  # ← Use the available version
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

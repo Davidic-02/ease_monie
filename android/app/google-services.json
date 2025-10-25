@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18716204332",
+    "project_id": "ease-monie",
+    "storage_bucket": "ease-monie.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18716204332:android:6a02621d44be3d38f1a089",
+        "android_client_info": {
+          "package_name": "com.example.ease_monie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD_XfbEazkPAgoSr5JCwVHl-quhdBN8u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
